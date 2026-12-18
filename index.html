@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#120c07">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Mahabalipuram Puzzle – Arjuna's Penance</title>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div class="title">
+      <h1>Mahabalipuram Puzzle</h1>
+      <p id="levelName">Part 1</p>
+      <p id="prompt">Drag each carving onto its matching dark shadow on the rock.</p>
+    </div>
+    <div class="stats">
+      <div><span id="count">0</span>/<span id="total">0</span><small>pieces</small></div>
+      <div><span id="time">0:00</span><small>time</small></div>
+    </div>
+  </header>
+
+  <div id="rock">
+    <img id="board" src="assets/board.jpg" alt="Arjuna's Penance rock relief with empty carving slots" draggable="false">
+    <img id="photo" src="assets/photo.jpg" alt="" draggable="false">
+    <div id="hint"></div>
+    <div id="placed"></div>
+    <div id="credit">Photo: “Descent of the Ganges” by Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons</div>
+  </div>
+
+  <aside id="tray">
+    <div class="tray-head">
+      <span>Carvings</span>
+      <span id="left">0 left</span>
+    </div>
+    <div id="slots"></div>
+    <div class="tray-buttons">
+      <button id="btnHint" title="Show where a piece goes">💡 Hint</button>
+      <button id="btnShuffle" title="Show different pieces">🔀 More</button>
+      <button id="btnPeek" title="Hold to see the finished rock">👁 Peek</button>
+      <button id="btnRestart" title="Start again">↺ Restart</button>
+    </div>
+  </aside>
+
+  <div id="toast"></div>
+</div>
+
+<div id="win" class="overlay hidden">
+  <div class="card">
+    <h2>Well done!</h2>
+    <p class="big"><span id="winTitle">You did it!</span> Time: <b id="winTime">0:00</b></p>
+    <p id="winText"></p>
+    <div class="card-buttons">
+      <button id="btnNext">Next: Part 2 →</button>
+      <button id="btnAgain" class="ghost-btn">Play again</button>
+      <button id="btnParts" class="ghost-btn">All parts</button>
+    </div>
+  </div>
+</div>
+
+<div id="start" class="overlay">
+  <div class="card">
+    <h2>Arjuna's Penance</h2>
+    <p class="sub">Mahabalipuram · Tamil Nadu</p>
+    <p>Pieces of this famous rock carving have gone missing! Choose a part and put it back together.</p>
+    <div class="parts">
+      <button class="part" data-level="0">
+        <img src="assets/thumb1.jpg" alt="">
+        <b>Part 1 · The Sages</b>
+        <small>Left rock · 45 carvings · fit each one into its shadow</small>
+      </button>
+      <button class="part" data-level="1">
+        <img src="assets/thumb2.jpg" alt="">
+        <b>Part 2 · The Elephants</b>
+        <small>Right rock · 25-piece jigsaw</small>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="pieces.js?v=5"></script>
+<script src="pieces2.js?v=5"></script>
+<script src="game.js?v=5"></script>
+</body>
+</html>
